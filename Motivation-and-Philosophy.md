@@ -2,4 +2,4 @@ This package was developed to encourage more students (and Professors teaching `
 
 We include `dfCompile`, which is similar to `broom`'s `augment` and `tidy` functions to assist students and data scientists in building graphics to their liking (either from the ground-up or updating provided graphics) by providing the data frames that created the associated `ggDiagnose` and `ggVis` graphics. In addition, we hope that access to this "raw" data would encourage students to develop a better understanding of what is going underneath the hood (in terms of `tidyverse` and `gglot2` paradigms).
 
-Recently, I've become aware of `ggfortify`, but I think this packages offers something different.
+Recently, I've become aware of `ggfortify`, but I think this packages offer something different.
